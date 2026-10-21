@@ -46,5 +46,6 @@ Backend engineer with 6+ years building production APIs and GraphQL platforms at
 ## 📫 Let's Connect
 
 - 💼 [LinkedIn](https://linkedin.com/in/hashmat-ibrahimi)
+- 🌐 [Portfolio](https://hibrahi000.github.io)
 - 📧 Hashmat.ibrahimi.21@gmail.com
 - 🌐 Open to senior backend and full-stack roles | Remote preferred | NYC/NJ area
