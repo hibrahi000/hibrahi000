@@ -1,6 +1,6 @@
 # Hey, I'm Hashmat 👋
 
-Backend engineer with 6+ years building production APIs and GraphQL platforms at American Express, BAE Systems, and Wells Fargo. I find problems other people walk past and I build the fix.
+Backend engineer with 7+ years building production APIs and GraphQL platforms at American Express, BAE Systems, and Wells Fargo. I find problems other people walk past and I build the fix.
 
 ## 🛠️ Tech Stack
 
@@ -20,7 +20,6 @@ Backend engineer with 6+ years building production APIs and GraphQL platforms at
 **[FitCheck](https://github.com/Hibrahi000/fitcheck)** — AI-powered clothing fit predictor
 - React Native + Expo for mobile
 - Node.js/TypeScript/Express/Prisma/PostgreSQL for the API
-- Python/FastAPI + Tesseract + OpenAI Vision API for size chart OCR
 - Auth system complete (registration + login with JWT + bcrypt + Zod validation)
 - Building measurement input and size recommendation engine next
 
@@ -33,7 +32,7 @@ Backend engineer with 6+ years building production APIs and GraphQL platforms at
 - Go-to person for GraphQL debugging and architecture questions
 
 **BAE Systems** (2021–2022) — Military job application portal, 1M+ users
-- Took over the entire backend two weeks in when the senior engineer quit
+- Took over the entire backend two weeks following a senior engineer transition
 - Cut API response times by 70% (800ms → 240ms) by finding N+1 query patterns in PostgreSQL
 - Learned Hapi.js on the fly while keeping production stable
 
@@ -47,5 +46,5 @@ Backend engineer with 6+ years building production APIs and GraphQL platforms at
 
 - 💼 [LinkedIn](https://linkedin.com/in/hashmat-ibrahimi)
 - 🌐 [Portfolio](https://hibrahi000.github.io)
-- 📧 Hashmat.ibrahimi.21@gmail.com
-- 🌐 Open to senior backend and full-stack roles | Remote preferred | NYC/NJ area
+- 📧 [Hashmat.ibrahimi.21@gmail.com](mailto:Hashmat.ibrahimi.21@gmail.com)
+- 📍 Open to Senior Backend & Full-Stack Engineering roles | Remote or Hybrid (NYC / NJ)
